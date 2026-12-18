@@ -16,7 +16,7 @@ return new class extends Migration
             $table->enum('status', ['PENDING', 'CONFIRMED', 'PREPARED', 'DELIVERED', 'CANCELLED'])->default('PENDING');
             $table->decimal('total_amount', 12, 2);
             $table->timestamps();
-            
+
             $table->unique(['order_id', 'shop_id']);
         });
 

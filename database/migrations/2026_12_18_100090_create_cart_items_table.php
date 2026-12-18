@@ -15,7 +15,7 @@ return new class extends Migration
             $table->integer('quantity');
             $table->decimal('unit_price', 12, 2);
             $table->timestamps();
-            
+
             $table->primary(['cart_id', 'product_id']);
         });
 

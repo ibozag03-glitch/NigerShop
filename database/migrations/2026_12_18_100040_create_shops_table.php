@@ -2,7 +2,6 @@
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
@@ -19,7 +18,7 @@ return new class extends Migration
             $table->string('cover_image_url')->nullable();
             $table->enum('status', ['ACTIVE', 'SUSPENDED', 'CLOSED'])->default('ACTIVE');
             $table->timestamps();
-            
+
             $table->foreign('vendor_id')->references('id')->on('vendors')->restrictOnDelete();
         });
     }

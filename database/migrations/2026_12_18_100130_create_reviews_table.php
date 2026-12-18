@@ -17,7 +17,7 @@ return new class extends Migration
             $table->text('comment')->nullable();
             $table->boolean('is_hidden')->default(false);
             $table->timestamps();
-            
+
             $table->unique(['customer_id', 'product_id']);
             $table->foreign('customer_id')->references('id')->on('customers')->restrictOnDelete();
         });

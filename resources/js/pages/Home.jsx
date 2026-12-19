@@ -1,3 +1,5 @@
+import PublicLayout from "../layouts/PublicLayout"
+
 function Home() {
     return (
         <div className="p-10">
@@ -7,8 +9,9 @@ function Home() {
                 Voir le catalogue
             </button>
         </div>
-        
     )
 }
+
+Home.layout = PublicLayout
 
 export default Home
